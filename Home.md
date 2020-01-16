@@ -1,0 +1,3 @@
+Welcome to the FusionLedgers wiki!
+
+EPIC Knowledge Society is building a Decentralised Data Fusion Ledger leveraging the power of cutting edge cryptographic primitives such as ZK SNARKS, Zokrates, Pendersen Commitments, Random Oracles, and Distributed Data Structures such as Direct Acyclic Graphs, Merkle Trees and JSON Schema. The fusion ledger is currently deployed using Ethereum and IPFS. We are planning the next iteration in Algorand and Aeternity. We will also upgrade the cryptographic primitives using ZK STARKS, Homomorphic Commitments, Interactive Oracle Proofs and Verifiable Random Functions.
